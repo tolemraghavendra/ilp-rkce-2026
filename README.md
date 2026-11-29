@@ -1,8 +1,8 @@
-﻿# project-1
-###Name : Tolem Raghavendra
-###Roll No : 24MC1A05C1
-###Language : Python
-###How to run :
+﻿#project-1
+### Name : Tolem Raghavendra
+### Roll No : 24MC1A05C1
+### Language : Python
+### How to run :
 ### 1. Clone the Repository
 
 ### 2. Open the Project Folder
